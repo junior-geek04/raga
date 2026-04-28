@@ -55,6 +55,11 @@ npm run dev
 - Create at least one test user in Authentication.
 - Use that credential on the login page.
 
+## Demo Login Credentials
+
+- Email: `demo@careops.com`
+- Password: `Demo@1234`
+
 ## Notification Use Case
 
 On `Patient Details` page, click `Trigger Reminder` to show a care alert notification via service worker.
